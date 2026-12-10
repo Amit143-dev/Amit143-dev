@@ -17,7 +17,7 @@ BCA student learning frontend web development and core computer science fundamen
 
 **Connect**
 
-[Email](mailto:amittirkery7002@gmail.com) ·  
+[Email](mailto:amittirkery7002@gmail.com) 
 <!-- Uncomment once you solve a few questions on LeetCode:
 . [LeetCode](https://leetcode.com/u/DOMBlade/)
 · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN)
